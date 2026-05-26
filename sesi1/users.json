@@ -8,5 +8,15 @@
         "name": "Siti",
         "age": 20,
         "job": "IT Consultant"
+    },
+    {
+        "name": "thoo",
+        "age": 21,
+        "job": "Backend engineer"
+    },
+    {
+        "name": "Abit",
+        "age": 24,
+        "job": "AI Prompt"
     }
 ]
